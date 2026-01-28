@@ -1,0 +1,1237 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PK IPNU IPPNU UIN Walisongo Semarang</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            background: linear-gradient(135deg, #039935 0%, #f1fa75 100%);
+            color: #333;
+            line-height: 1.5;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+        
+        .container {
+            width: 100%;
+            max-width: 560px; /* Diperlebar */
+            margin: 0 auto;
+        }
+        
+        .card {
+            background-color: white;
+            border-radius: 20px;
+            padding: 35px 30px; /* Diperlebar */
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.15);
+            text-align: center;
+        }
+        
+        /* Header Section */
+        .header {
+            margin-bottom: 30px;
+        }
+        
+        .profile-img {
+            width: 110px; /* Sedikit lebih besar */
+            height: 110px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid #f5f5f5;
+            margin-bottom: 20px;
+        }
+        
+        h1 {
+            font-size: 24px; /* Sedikit lebih besar */
+            font-weight: 700;
+            margin-bottom: 5px;
+            color: #222;
+        }
+        
+        .subtitle {
+            font-size: 14px;
+            color: #666;
+            margin-bottom: 15px;
+            font-weight: 500;
+        }
+        
+        .category-badge {
+            display: inline-block;
+            background-color: #f0f7ff;
+            color: #01c01a;
+            font-size: 12px;
+            font-weight: 600;
+            padding: 6px 15px; /* Sedikit lebih lebar */
+            border-radius: 20px;
+            margin-bottom: 5px;
+            letter-spacing: 0.5px;
+        }
+        
+        /* Links Section */
+        .links-section {
+            margin-bottom: 30px;
+        }
+        
+        .section-title {
+            font-size: 16px;
+            font-weight: 600;
+            color: #222;
+            margin-bottom: 20px;
+            text-align: left;
+            padding-left: 10px;
+        }
+        
+        .link-button {
+            display: flex;
+            align-items: center;
+            background-color: #f8f9fa;
+            border-radius: 12px;
+            padding: 18px 22px; /* Sedikit lebih besar */
+            margin-bottom: 15px;
+            border: 1px solid #eaeaea;
+            text-decoration: none;
+            color: #222;
+            transition: all 0.2s ease;
+            cursor: pointer;
+        }
+        
+        .link-button:hover {
+            background-color: #d5ffde;
+            border-color: #ccffcf;
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+        }
+        
+        .link-icon {
+            width: 42px; /* Sedikit lebih besar */
+            height: 42px;
+            border-radius: 10px;
+            background-color: #eef7ff;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 18px; /* Sedikit lebih lebar */
+            flex-shrink: 0;
+        }
+        
+        .link-icon i {
+            font-size: 19px; /* Sedikit lebih besar */
+            color: #00b33c;
+        }
+        
+        .link-content {
+            text-align: left;
+            flex-grow: 1;
+        }
+        
+        .link-title {
+            font-size: 16px; /* Sedikit lebih besar */
+            font-weight: 600;
+            color: #222;
+            margin-bottom: 3px;
+        }
+        
+        .link-description {
+            font-size: 13px;
+            color: #666;
+        }
+        
+        /* Social Media Section */
+        .social-section {
+            margin-bottom: 25px;
+        }
+        
+        .social-title {
+            font-size: 14px;
+            font-weight: 600;
+            color: #666;
+            margin-bottom: 15px;
+        }
+        
+        .social-icons {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+        }
+        
+        .social-icon {
+            width: 46px; /* Sedikit lebih besar */
+            height: 46px;
+            border-radius: 50%;
+            background-color: #f5f5f5;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #666;
+            font-size: 19px; /* Sedikit lebih besar */
+            transition: all 0.2s ease;
+            text-decoration: none;
+        }
+        
+        .social-icon:hover {
+            background-color: #e2ffec;
+            color: rgb(0, 0, 0);
+            transform: translateY(-3px);
+        }
+
+        
+        /* Footer */
+        .footer {
+            margin-top: 20px;
+            padding-top: 20px;
+            border-top: 1px solid #f0f0f0;
+        }
+        
+        .footer-text {
+            font-size: 12px;
+            color: #999;
+            margin-bottom: 10px;
+        }
+        
+        /* Detail Page Styles - STRUKTUR ORGANISASI */
+        .detail-page {
+            display: none;
+            background-color: white;
+            border-radius: 20px;
+            padding: 35px 30px; /* Diperlebar */
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.15);
+            text-align: left;
+            max-width: 650px; /* Diperlebar */
+            width: 100%;
+            overflow-y: auto;
+            max-height: 90vh;
+        }
+        
+        .detail-page.active {
+            display: block;
+        }
+        
+        .back-button {
+            display: inline-flex;
+            align-items: center;
+            background: #f0f7ff;
+            border: 2px solid #ccffe0;
+            color: #00a537;
+            font-size: 14px;
+            font-weight: 500;
+            cursor: pointer;
+            border-radius: 10px;
+            margin-bottom: 25px;
+            padding: 10px 18px;
+            transition: all 0.2s ease;
+        }
+        
+        .back-button i {
+            margin-right: 8px;
+            transition: all 0.2s ease;
+        }
+        
+        .back-button:hover {
+        background: linear-gradient(135deg, #e0efff, #d6e9ff);
+        transform: translateY(-3px);
+        box-shadow: 0 6px 15px rgba(0, 102, 204, 0.2);
+        }
+
+        .detail-title {
+            font-size: 22px;
+            font-weight: 700;
+            color: #222;
+            margin-bottom: 25px;
+            text-align: center;
+        }
+        
+        /* Struktur Ketua Section */
+        .ketua-section {
+            margin-bottom: 30px;
+        }
+        
+        .section-subtitle {
+            font-size: 18px;
+            font-weight: 600;
+            color: #000000;
+            margin-bottom: 20px;
+            text-align: center;
+            padding-bottom: 8px;
+            border-bottom: 2px solid #f0f0f0;
+        }
+        
+        /* Container untuk kedua ketua berdampingan */
+        .ketua-container {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+        
+        @media (min-width: 450px) {
+            .ketua-container {
+                flex-direction: row;
+            }
+        }
+        
+        /* Button/Kartu Ketua */
+        .ketua-card {
+            flex: 1;
+            background: #c9ecd2;
+            border-radius: 15px;
+            padding: 22px; /* Sedikit lebih besar */
+            border: 1px solid #eaeaea;
+            transition: all 0.3s ease;
+            cursor: pointer;
+            min-width: 0;
+            text-align: center;
+        }
+        
+        .ketua-card:hover {
+            background: #f0f7ff;
+            border-color: #cce0ff;
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+        }
+        
+        .ketua-header {
+            margin-bottom: 15px;
+        }
+        
+        .ketua-position-title {
+            font-size: 14px;
+            font-weight: 600;
+            color: #666;
+            margin-bottom: 10px;
+        }
+        
+        .badge-ipnu {
+            background-color: #e3f2fd;
+            color: #2ec009;
+            padding: 5px 15px; /* Sedikit lebih lebar */
+            border-radius: 15px;
+            font-size: 12px;
+            font-weight: 600;
+            display: inline-block;
+            margin-bottom: 10px;
+        }
+        
+        .badge-ippnu {
+            background-color: #ebffed;
+            color: #25b800;
+            padding: 5px 15px; /* Sedikit lebih lebar */
+            border-radius: 15px;
+            font-size: 12px;
+            font-weight: 600;
+            display: inline-block;
+            margin-bottom: 10px;
+        }
+        
+        .ketua-photo {
+            width: 120px; /* Sedikit lebih besar */
+            height: 120px;
+            border-radius: 15px;
+            object-fit: cover;
+            border: 4px solid white;
+            margin: 0 auto 15px;
+            display: block;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            transition: all 0.3s ease;
+        }
+        
+        .ketua-name {
+            font-size: 16px;
+            font-weight: 700;
+            color: #222;
+            margin-bottom: 5px;
+        }
+        
+        .ketua-major {
+            font-size: 14px;
+            color: #666;
+            margin-bottom: 15px;
+        }
+        
+        /* Logo Page Styles */
+        .logo-container {
+            display: flex;
+            flex-direction: column;
+            gap: 30px;
+            margin-top: 25px;
+        }
+        
+        @media (min-width: 450px) {
+            .logo-container {
+                flex-direction: row;
+            }
+        }
+        
+        .logo-card {
+            flex: 1;
+            text-align: center;
+            padding: 25px;
+            background: #f8f9fa;
+            border-radius: 15px;
+            border: 1px solid #eaeaea;
+        }
+        
+        .logo-img {
+            width: 170px; /* Logo lebih besar */
+            height: 170px;
+            object-fit: contain;
+            margin-bottom: 20px;
+        }
+        
+        .logo-title {
+            font-size: 16px;
+            font-weight: 700;
+            color: #222;
+            margin-bottom: 10px;
+        }
+        
+        .logo-desc {
+            font-size: 13px;
+            color: #666;
+            line-height: 1.5;
+        }
+        
+        /* Visi Misi Page Styles */
+        .visi-misi-container {
+            margin-top: 25px;
+            max-width: 560px;
+        }
+        
+        .visi-misi-card {
+            background: #f8f9fa;
+            border-radius: 15px;
+            padding: 25px;
+            margin-bottom: 20px;
+            border-left: 4px solid #00a357;
+        }
+        
+        .visi-misi-title {
+            font-size: 18px;
+            font-weight: 700;
+            color: #222;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+        }
+        
+        .visi-misi-title i {
+            margin-right: 10px;
+            color: #00ad09;
+        }
+        
+        .visi-misi-content {
+            font-size: 14px;
+            color: #444;
+            line-height: 1.7;
+        }
+        
+        .visi-misi-content ul {
+            padding-left: 20px;
+            margin-top: 10px;
+        }
+        
+        .visi-misi-content li {
+            margin-bottom: 10px;
+            line-height: 1.6;
+        }
+        
+        /* Struktur Lengkap Page */
+        .struktur-lengkap-page {
+            display: none;
+            background-color: white;
+            border-radius: 20px;
+            padding: 35px 30px; /* Diperlebar */
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.15);
+            text-align: left;
+            max-width: 500px; /* Diperlebar */
+            width: 100%;
+            overflow-y: auto;
+            max-height: 90vh;
+        }
+        
+        .struktur-lengkap-page.active {
+            display: block;
+        }
+        
+        .struktur-header {
+            text-align: center;
+            margin-bottom: 25px;
+        }
+        
+        .struktur-org-title {
+            font-size: 20px;
+            font-weight: 700;
+            color: #222;
+            margin-bottom: 5px;
+        }
+        
+        .struktur-org-subtitle {
+            font-size: 14px;
+            color: #666;
+            margin-bottom: 15px;
+        }
+        
+        .struktur-list {
+            margin-top: 20px;
+        }
+        
+        .struktur-item {
+            background: #f8f9fa;
+            border-radius: 12px;
+            padding: 16px; /* Sedikit lebih besar */
+            margin-bottom: 12px;
+            border-left: 4px solid #00993b;
+            transition: all 0.2s ease;
+        }
+        
+        .struktur-item:hover {
+            background: #f0f7ff;
+            transform: translateX(5px);
+        }
+        
+        .struktur-role {
+            font-size: 15px;
+            font-weight: 600;
+            color: #222;
+            margin-bottom: 5px;
+            display: flex;
+            align-items: center;
+        }
+        
+        .struktur-role i {
+            margin-right: 10px;
+            color: #07dd00;
+            font-size: 14px;
+        }
+        
+        .struktur-desc {
+            font-size: 13px;
+            color: #666;
+            margin-left: 24px;
+        }
+        
+        .struktur-note {
+            background: #fff8e1;
+            border-radius: 10px;
+            padding: 16px; /* Sedikit lebih besar */
+            margin-top: 20px;
+            font-size: 13px;
+            color: #666;
+            border-left: 4px solid #ffc107;
+        }
+        
+        @media (max-width: 500px) {
+            .card, .detail-page, .struktur-lengkap-page {
+                padding: 25px 20px;
+            }
+            
+            .profile-img {
+                width: 100px;
+                height: 100px;
+            }
+            
+            h1 {
+                font-size: 22px;
+            }
+            
+            .link-button {
+                padding: 16px 20px;
+            }
+            
+            .ketua-container, .logo-container {
+                flex-direction: column;
+            }
+            
+            .ketua-card, .logo-card {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Main Page -->
+    <div class="container" id="mainPage">
+        <div class="card">
+            <!-- Header Section -->
+            <div class="header">
+                <img src="https://drive.google.com/file/d/1_4GCDW65Bs2LJXEUw6xvU0BqNgbsd4Te/view?usp=drive_link" alt="Logo Organisasi" class="profile-img">
+                <h1>PK IPNU IPPNU UIN Walisongo</h1>
+                <div class="subtitle"></div>
+                <div class="category-badge">Organisasi</div>
+            </div>
+            
+            <!-- Links Section -->
+            <div class="links-section">
+                <div class="section-title"></div>
+                
+                <!-- Visi & Misi Button -->
+                <div class="link-button" id="visiMisiLink">
+                    <div class="link-icon">
+                        <i class="fas fa-bullseye"></i>
+                    </div>
+                    <div class="link-content">
+                        <div class="link-title">Profil PK</div>
+                        <div class="link-description">Visi, Misi, dan Tujuan Organisasi</div>
+                    </div>
+                </div>
+                
+                <!-- Logo Button -->
+                <div class="link-button" id="logoLink">
+                    <div class="link-icon">
+                        <i class="fas fa-image"></i>
+                    </div>
+                    <div class="link-content">
+                        <div class="link-title">Logo</div>
+                        <div class="link-description">Logo IPNU dan IPPNU Resmi</div>
+                    </div>
+                </div>
+                
+                <!-- Struktur Button -->
+                <div class="link-button" id="strukturLink">
+                    <div class="link-icon">
+                        <i class="fas fa-sitemap"></i>
+                    </div>
+                    <div class="link-content">
+                        <div class="link-title">Struktur Organisasi</div>
+                        <div class="link-description">Struktur Kepengurusan 2025/2026</div>
+                    </div>
+                </div>
+                
+                <!-- Kontak Button -->
+                <div class="link-button" id="kontakLink">
+                    <div class="link-icon">
+                        <i class="fas fa-address-book"></i>
+                    </div>
+                    <div class="link-content">
+                        <div class="link-title">Contact Person</div>
+                        <div class="link-description"></div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Social Media Section -->
+            <div class="social-section">
+                <div class="social-title">Sosial Media</div>
+                <div class="social-icons">
+                    <a href="https://instagram.com/pkptipnuippnuws" target="_blank" class="social-icon">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a href="https://www.youtube.com/@ipnuippnuuinwalisongo3066" target="_blank" class="social-icon">
+                        <i class="fab fa-youtube"></i>
+                    </a>
+                    <a href="https://facebook.com/PkptIpnuIppnuWalisongo" target="_blank" class="social-icon">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+                </div>
+            </div>
+            
+            <!-- Footer -->
+            <div class="footer">
+                <div class="footer-text">PK IPNU IPPNU UIN Walisongo Semarang © 2025</div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Visi & Misi Detail Page -->
+    <div class="container detail-page" id="visiMisiDetailPage">
+        <button class="back-button" id="backButtonVisiMisi">
+            <i class="fas fa-arrow-left"></i> Kembali
+        </button>
+        
+        <h1 class="detail-title">Visi & Misi Organisasi</h1>
+        
+        <div class="visi-misi-container">
+            <div class="visi-misi-card">
+                <div class="visi-misi-title">
+                    <i class="fas fa-eye"></i> Visi
+                </div>
+                <div class="visi-misi-content">
+                    <p>Terwujudnya pelajar bangsa yang bertaqwa kepada Allah SWT., berilmu, berakhlak mulia, berwawasan kebangsaan dan bertanggungjawab atas tegaknya syariat Islam menurut faham Ahlussunnah wal Jama'ah, berdasarkan Pancasila dan Undang-Undang Dasar 1945.</p>
+                </div>
+            </div>
+            
+            <div class="visi-misi-card">
+                <div class="visi-misi-title">
+                    <i class="fas fa-bullseye"></i> Misi
+                </div>
+                <div class="visi-misi-content">
+                    <ul>
+                        <li>Menghimpun dan membina pelajar Nahdlatul Ulama untuk mengembangkan potensi diri.</li>
+                        <li>Mempersiapkan kader intelektual sebagai penerus perjuangan bangsa.</li>
+                        <li>Mengusahakan tercapainya tujuan organisasi dengan program yang relevan.</li>
+                        <li>Menjalin komunikasi dan kerjasama dengan berbagai pihak.</li>
+                        <li>Membangun kader NU yang berakhlakul karimah, demokratis, dan berwawasan kebangsaan.</li>
+                        <li>Mengembangkan potensi kader agar memiliki kualitas dan kesetaraan gender.</li>
+                        <li>Membentuk kader yang dinamis, kreatif, dan inovatif dalam menghadapi tantangan zaman.</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="visi-misi-card">
+                <div class="visi-misi-title">
+                    <i class="fas fa-university"></i> Tujuan PK IPNU IPPNU UIN Walisongo Semarang
+                </div>
+                <div class="visi-misi-content">
+                    <ul>
+                        <li>Membina pelajar dan mahasiswa NU di UIN Walisongo Semarang</li>
+                        <li>Mengembangkan potensi intelektual, spiritual, dan sosial kader</li>
+                        <li>Menjadi mitra strategis dalam pengembangan pendidikan di kampus</li>
+                        <li>Mengaktualisasikan nilai-nilai Ahlussunnah wal Jama'ah</li>
+                        <li>Mempersiapkan kader yang berkontribusi untuk masyarakat dan bangsa</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Logo Detail Page -->
+    <div class="container detail-page" id="logoDetailPage">
+        <button class="back-button" id="backButtonLogo">
+            <i class="fas fa-arrow-left"></i> Kembali
+        </button>
+        
+        <h1 class="detail-title">Logo Organisasi</h1>
+        
+        <div class="logo-container">
+            <!-- Logo IPNU -->
+            <div class="logo-card">
+                <div class="badge-ipnu">IPNU</div>
+                <img src="Logo-ipnu.png" alt="Logo IPNU" class="logo-img">
+                <div class="logo-title">Logo IPNU</div>
+                <div class="logo-desc">Ikatan Pelajar Nahdlatul Ulama (IPNU) adalah organisasi pelajar di bawah naungan Nahdlatul Ulama.</div>
+            </div>
+            
+            <!-- Logo IPPNU -->
+            <div class="logo-card">
+                <div class="badge-ippnu">IPPNU</div>
+                <img src="logo-ippnu.png" alt="Logo IPPNU" class="logo-img">
+                <div class="logo-title">Logo IPPNU</div>
+                <div class="logo-desc">Ikatan Pelajar Putri Nahdlatul Ulama (IPPNU) adalah organisasi pelajar putri di bawah naungan Nahdlatul Ulama.</div>
+            </div>
+        </div>
+        
+        <div class="visi-misi-card" style="margin-top: 25px;">
+            <div class="visi-misi-title">
+                <i class="fas fa-info-circle"></i> Informasi Logo
+            </div>
+            <div class="visi-misi-content">
+                <p>Logo IPNU dan IPPNU merupakan identitas resmi organisasi yang mengandung makna dan filosofi perjuangan.</p>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Struktur Organisasi Detail Page -->
+    <div class="container detail-page" id="strukturDetailPage">
+        <button class="back-button" id="backButtonStruktur">
+            <i class="fas fa-arrow-left"></i> Kembali
+        </button>
+        
+        <h1 class="detail-title">Struktur Organisasi</h1>
+        
+        <div class="ketua-section">
+            <h2 class="section-subtitle">Ketua IPNU IPPNU</h2>
+            
+            <div class="ketua-container">
+                <!-- Ketua IPNU -->
+                <div class="ketua-card" id="ketuaIPNU">
+                    <div class="ketua-header">
+                        <div class="badge-ipnu">IPNU</div>
+                        <div class="ketua-position-title">Ketua IPNU</div>
+                        <img src="Logo-ipnu.png" alt="Foto Ketua IPNU" class="ketua-photo">
+                        <div class="ketua-name">Hasya Muhammad Ajriya</div>
+                        <div class="ketua-major">Manajemen Dakwah</div>
+                    </div>
+                </div>
+                
+                <!-- Ketua IPPNU -->
+                <div class="ketua-card" id="ketuaIPPNU">
+                    <div class="ketua-header">
+                        <div class="badge-ippnu">IPPNU</div>
+                        <div class="ketua-position-title">Ketua IPPNU</div>
+                        <img src="logo-ippnu.png" alt="Foto Ketua IPPNU" class="ketua-photo">
+                        <div class="ketua-name">Tisya Ayu Alifia</div>
+                        <div class="ketua-major">Gizi</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Struktur Lengkap IPNU -->
+    <div class="container struktur-lengkap-page" id="strukturIPNUPage">
+        <button class="back-button" id="backButtonStrukturIPNU">
+            <i class="fas fa-arrow-left"></i> Kembali
+        </button>
+        
+        <div class="struktur-header">
+            <div class="badge-ipnu" style="margin-bottom: 15px;">IPNU</div>
+            <div class="struktur-org-title">Struktur Lengkap IPNU</div>
+            <div class="struktur-org-subtitle">Periode 2025/2026</div>
+            <div style="display: flex; align-items: center; justify-content: center; margin-top: 10px;">
+                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=60&q=80" alt="Foto Ketua IPNU" style="width: 50px; height: 50px; border-radius: 50%; object-fit: cover; margin-right: 10px;">
+                <div style="text-align: left;">
+                    <div style="font-weight: 600; font-size: 14px;">Hasya Muhammad Ajriya</div>
+                    <div style="font-size: 12px; color: #888;">Ketua IPNU</div>
+                    <div style="font-size: 12px; color: #888;">Manajemen Dakwah</div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="struktur-list">
+            <div class="struktur-item">
+                <div class="struktur-role">
+                    <i class="fas fa-user-tie"></i> Sekretaris Umum
+                </div>
+                <div class="struktur-desc">Muhammad Ikhsan</div>
+            </div>
+            
+            <div class="struktur-item">
+                <div class="struktur-role">
+                    <i class="fas fa-money-bill-wave"></i> Bendahara
+                </div>
+                <div class="struktur-desc">Bendahara Umum : Muhammad Faridh Sayfullah</div>
+                <div class="struktur-desc">Bendahara 1 : Muhammad Fadhlan Maskuri</div>
+            </div>
+            
+            <div class="struktur-item">
+                <div class="struktur-role">
+                    <i class="fas fa-sitemap"></i> Departemen Organisasi
+                </div>
+                <div class="struktur-desc">Wakil Ketua 1 : Muhammad Syarifuddin Aufa</div>
+                <div class="struktur-desc">Wakil Sekretaris 1 : Ragil Satriyo</div>
+                <div class="struktur-desc">Anggota</div>
+                <ul class="struktur-desc" style="padding-left: 30px;">
+                    <li>Muhammad Daffa Zain Albay</li>
+                </ul>
+            </div>
+            
+            <div class="struktur-item">
+                <div class="struktur-role">
+                    <i class="fas fa-users-cog"></i> Departemen Kaderisasi
+                </div>
+                <div class="struktur-desc">Wakil Ketua 2 : Ahmad Syukron Ma'nun</div>
+                <div class="struktur-desc">Wakil Sekretaris 2 : Nasrul Huda</div>
+                <div class="struktur-desc">Anggota</div>
+                <ul class="struktur-desc" style="padding-left: 30px;">
+                    <li>Muhammad Izzul Haq</li>
+                </ul>
+            </div>
+            
+            <div class="struktur-item">
+                <div class="struktur-role">
+                    <i class="fas fa-graduation-cap"></i> Departemen Pendidikan & Dakwah
+                </div>
+                <div class="struktur-desc">Wakil Ketua 3 : Laksono Jiyanda Ghandy</div>
+                <div class="struktur-desc">Wakil Sekretaris 3 : Firman Alfu Ni'am</div>
+                <div class="struktur-desc">Anggota</div>
+                <ul class="struktur-desc" style="padding-left: 30px;">
+                    <li>Syauqibillah Prabowo</li>
+                    <li>Muhammad Sukron</li>
+                </ul>
+            </div>
+            
+            <div class="struktur-item">
+                <div class="struktur-role">
+                    <i class="fas fa-running"></i> Departemen Olahraga, Seni & Budaya
+                </div>
+                <div class="struktur-desc">Wakil Ketua 4 : Muhammad Imam Syafi'i</div>
+                <div class="struktur-desc">Wakil Sekretaris 4 : Ahmad Ulin Nuha</div>
+                <div class="struktur-desc">Anggota</div>
+                <ul class="struktur-desc" style="padding-left: 30px;">
+                    <li>Muhammad Wildanul Huda</li>
+                    <li>Faiq Ubaidillah</li>
+                    <li>Rofi Alhusaini</li>
+                </ul>
+            </div>
+            
+            <div class="struktur-item">
+                <div class="struktur-role">
+                    <i class="fas fa-book-open"></i> Departemen Riset & Pengembangan Literasi
+                </div>
+                <div class="struktur-desc">Wakil Ketua 5 : Muhammad Azizi Muslih</div>
+                <div class="struktur-desc">Wakil Sekretaris 5 : Maulana Azis Bahrudin</div>
+                <div class="struktur-desc">Anggota</div>
+                <ul class="struktur-desc" style="padding-left: 30px;">
+                    <li>Rifaldi Hasan Amrullah</li>
+                </ul>
+            </div>
+            
+            <div class="struktur-item">
+                <div class="struktur-role">
+                    <i class="fas fa-network-wired"></i> Departemen  Jaringan, Komunikasi & Informasi
+                </div>
+                <div class="struktur-desc">Wakil Ketua 6 : Muhammad Aflahul Wafi</div>
+                <div class="struktur-desc">Wakil Sekretaris 6 : Ahmad Muzakky</div>
+                <div class="struktur-desc">Anggota</div>
+                <ul class="struktur-desc" style="padding-left: 30px;">
+                    <li>Wildan Fami Al-Ikfa</li>
+                </ul>
+            </div>
+            
+            <div class="struktur-item">
+                <div class="struktur-role">
+                    <i class="fas fa-business-time"></i> Lembaga Kewirausahaan
+                </div>
+                <div class="struktur-desc">Direktur : Zunus Maruta</div>
+                <div class="struktur-desc">Sekretaris : Muhammad Alfin Alfatih</div>
+                <div class="struktur-desc">Anggota</div>
+                <ul class="struktur-desc" style="padding-left: 30px;">
+                    <li>Fachri Faliq Akbar</li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="struktur-note">
+            <i class="fas fa-info-circle"></i> Struktur Organisasi ini berlaku untuk Masa Khidmat 2025-2026.
+        </div>
+    </div>
+    
+    <!-- Struktur Lengkap IPPNU -->
+    <div class="container struktur-lengkap-page" id="strukturIPPNUPage">
+        <button class="back-button" id="backButtonStrukturIPPNU">
+            <i class="fas fa-arrow-left"></i> Kembali
+        </button>
+        
+        <div class="struktur-header">
+            <div class="badge-ippnu" style="margin-bottom: 15px;">IPPNU</div>
+            <div class="struktur-org-title">Struktur Lengkap IPPNU</div>
+            <div class="struktur-org-subtitle">Periode 2025/2026</div>
+            <div style="display: flex; align-items: center; justify-content: center; margin-top: 10px;">
+                <img src="https://images.unsplash.com/photo-1494790108755-2616b612b786?ixlib=rb-4.0.3&auto=format&fit=crop&w=60&q=80" alt="Foto Ketua IPPNU" style="width: 50px; height: 50px; border-radius: 50%; object-fit: cover; margin-right: 10px;">
+                <div style="text-align: left;">
+                    <div style="font-weight: 600; font-size: 14px;">Tisya Ayu Alifia</div>
+                    <div style="font-size: 12px; color: #666;">Ketua IPPNU</div>
+                    <div style="font-size: 12px; color: #888;">Gizi</div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="struktur-list">
+            <div class="struktur-item">
+                <div class="struktur-role">
+                    <i class="fas fa-user-tie"></i> Sekretaris Umum
+                </div>
+                <div class="struktur-desc">Tasya Ayu Camilia</div>
+            </div>
+            
+            <div class="struktur-item">
+                <div class="struktur-role">
+                    <i class="fas fa-money-bill-wave"></i> Bendahara
+                </div>
+                <div class="struktur-desc">Bendahara Umum : Famelia Eka Nurlisa</div>
+                <div class="struktur-desc">Wakil Bendahara : Sri Rahayuningsih</div>
+            </div>
+            
+            <div class="struktur-item">
+                <div class="struktur-role">
+                    <i class="fas fa-sitemap"></i> Departemen Organisasi
+                </div>
+                <div class="struktur-desc">Wakil Ketua 1 : Luqyana Durrotun Nafisah</div>
+                <div class="struktur-desc">Wakil Sekretaris 1 : Annisa</div>
+                <div class="struktur-desc">Koordinator : Farica Mutia Romadhon</div>
+                <div class="struktur-desc">Anggota</div>
+                <ul style="padding-left: 30px;" class="struktur-desc">
+                    <li>Nurdianingsih</li>
+                    <li>Khalimatus Sa'diyah</li>
+                    <li>Fatikhatur Rohmah</li>
+                    <li>Tiara Azzahra</li>
+                </ul>
+
+            </div>
+            
+            <div class="struktur-item">
+                <div class="struktur-role">
+                    <i class="fas fa-users-cog"></i> Departemen Kaderisasi
+                </div>
+                <div class="struktur-desc">Wakil Ketua 2 : Siti Nur Saidah</div>
+                <div class="struktur-desc">Wakil Sekretaris 2 : Ratna Nafariyatul Izza</div>
+                <div class="struktur-desc">Koordinator : Luk Lu'ul Hikmah</div>
+                <div class="struktur-desc">Anggota</div>
+                <ul style="padding-left: 30px;" class="struktur-desc">
+                    <li>Ummi Ma'rifatul Fadhilah</li>
+                    <li>Ika Nur Safitri</li>
+                    <li>Fatimatus Zahro</li>
+                </ul>
+            </div>
+            
+            <div class="struktur-item">
+                <div class="struktur-role">
+                    <i class="fas fa-graduation-cap"></i> Departemen Pendidikan & Dakwah
+                </div>
+                <div class="struktur-desc">Wakil Ketua 3 : Aniq Saahilaturrizqi Mudzongafah</div>
+                <div class="struktur-desc">Wakil Sekretaris 3 : Iin Indana Zulfa</div>
+                <div class="struktur-desc">Koordinator : Mazida Camalia</div>
+                <div class="struktur-desc">Anggota</div>
+                <ul style="padding-left: 30px;" class="struktur-desc">
+                    <li>Itsna Mufidatin Alayya</li>
+                    <li>Nasywa Khuzaiman</li>
+                    <li>Bilqis Mutiara</li>
+                    <li>Nurul Hafidhoh Azzahro</li>
+                    <li>Naura Safa Alvizah</li>
+                    <li>Hilyatun Nabilah</li>
+                    <li>Ameliana Rustiana Dewi</li>
+                </ul>
+            </div>
+            
+            <div class="struktur-item">
+                <div class="struktur-role">
+                    <i class="fas fa-running"></i> Departemen Olahraga, Seni & Budaya
+                </div>
+                <div class="struktur-desc">Wakil Ketua 4 : Laili Najwa Alisa</div>
+                <div class="struktur-desc">Wakil Sekretaris 4 : Nazillatul Faqiroh</div>
+                <div class="struktur-desc">Koordinator : Amaliya Mumtaza Shofro</div>
+                <div class="struktur-desc">Anggota</div>
+                <ul style="padding-left: 30px;" class="struktur-desc">
+                    <li>Nasywa Maulida</li>
+                    <li>Sri Putri Handayani</li>
+                    <li>Putri Shofatul Marwah</li>
+                </ul>
+            </div>
+            
+            <div class="struktur-item">
+                <div class="struktur-role">
+                    <i class="fas fa-book-open"></i> Departemen Riset & Pengembangan Literasi
+                </div>
+                <div class="struktur-desc">Wakil Ketua 5 : Ully Rifa’at Eliya Husna</div>
+                <div class="struktur-desc">Wakil Sekretaris 5 : Masyitoh</div>
+                <div class="struktur-desc">Koordinator : Nadia Maharani</div>
+                <div class="struktur-desc">Anggota</div>
+                <ul style="padding-left: 30px;" class="struktur-desc">
+                    <li>Inaayatul Mustafidah</li>
+                    <li>Anis Waturrofiah</li>
+                    <li>Nurul Anifa</li>
+                    <li>Rahma Agistina</li>
+                </ul>
+            </div>
+            
+            <div class="struktur-item">
+                <div class="struktur-role">
+                    <i class="fas fa-network-wired"></i> Departemen Jaringan, Komunikasi & Informasi
+                </div>
+                <div class="struktur-desc">Wakil Ketua 6 : Amelina Mardiyani Fadhila</div>
+                <div class="struktur-desc">Wakil Sekretaris 6 : Endang Supriyati</div>
+                <div class="struktur-desc">Koordinator : Shabrina Nuha Rosyidah</div>
+                <div class="struktur-desc">Anggota</div>
+                <ul style="padding-left: 30px;" class="struktur-desc">
+                    <li>Faadhillah Ghania Savitri</li>
+                    <li>Fara Intan Anggraeni</li>
+                </ul>
+            </div>
+            
+            <div class="struktur-item">
+                <div class="struktur-role">
+                    <i class="fas fa-business-time"></i> Lembaga Kewirausahaan
+                </div>
+                <div class="struktur-desc">Direktur : Annisa Nr Safitri</div>
+                <div class="struktur-desc">Sekretaris : Melia Mutia Sari</div>
+                <div class="struktur-desc">Bendahara : Luthfiatur Rohmah</div>
+                <div class="struktur-desc">Anggota</div>
+                <ul style="padding-left: 30px;" class="struktur-desc">
+                    <li>Meylina</li>
+                    <li>Nila Umrotul Ainiyah</li>
+                    <li>Safrina Rizkatunnisa’</li>
+                    <li>Nurjanah</li>
+                    <li>Diva Romandhoni</li>
+                    <li>Zada Lailatus</li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="struktur-note">
+            <i class="fas fa-info-circle"></i> Struktur Organisasi ini berlaku untuk Masa Bakti 2025/2026.
+        </div>
+    </div>
+    
+    <!-- Kontak Detail Page -->
+<div class="container detail-page" id="kontakDetailPage">
+    <button class="back-button" id="backButtonKontak">
+        <i class="fas fa-arrow-left"></i> Kembali
+    </button>
+    
+    <h1 class="detail-title">Contact Person</h1>
+    
+    <!-- Container untuk button WhatsApp berdampingan -->
+    <div style="margin: 40px 0;">
+        <div style="display: flex; justify-content: center; gap: 40px; flex-wrap: wrap;">
+            <!-- Button WhatsApp Ketua IPNU -->
+            <a href="https://wa.me/62859106723316" 
+               target="_blank" 
+               class="whatsapp-button" 
+               style="text-decoration: none;">
+                <div class="whatsapp-button-inner">
+                    <i class="fab fa-whatsapp" style="font-size: 50px; color: white; margin-bottom: 10px;"></i>
+                    <div style="color: white; font-weight: 600; font-size: 14px; text-align: center;">Ketua IPNU</div>
+                    <div style="color: white; font-weight: 600; font-size: 10px; text-align: center;">Rekan Hasya</div>
+                </div>
+            </a>
+            
+            <!-- Button WhatsApp Ketua IPPNU -->
+            <a href="https://wa.me/6283848746362" 
+               target="_blank" 
+               class="whatsapp-button" 
+               style="text-decoration: none;">
+                <div class="whatsapp-button-inner">
+                    <i class="fab fa-whatsapp" style="font-size: 50px; color: white; margin-bottom: 10px;"></i>
+                    <div style="color: white; font-weight: 600; font-size: 14px; text-align: center;">Ketua IPPNU</div>
+                    <div style="color: white; font-weight: 600; font-size: 10px; text-align: center;">Rekanita Tisya</div>
+                </div>
+            </a>
+        </div>
+    </div>
+    
+    <style>
+        /* Style untuk button WhatsApp */
+        .whatsapp-button {
+            display: block;
+        }
+        
+        .whatsapp-button-inner {
+            width: 130px;
+            height: 130px;
+            background: linear-gradient(135deg, #25D366, #128C7E);
+            border-radius: 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 8px 20px rgba(37, 211, 102, 0.3);
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+        
+        /* EFEK HOVER - Ini yang akan membuat button bergerak */
+        .whatsapp-button:hover .whatsapp-button-inner {
+            transform: translateY(-8px);
+            box-shadow: 0 15px 30px rgba(37, 211, 102, 0.4);
+            background: linear-gradient(135deg, #128C7E, #25D366);
+        }
+        
+        /* Efek saat ditekan */
+        .whatsapp-button:active .whatsapp-button-inner {
+            transform: translateY(-4px);
+            box-shadow: 0 5px 15px rgba(37, 211, 102, 0.3);
+        }
+        
+        /* Responsif untuk mobile */
+        @media (max-width: 500px) {
+            #kontakDetailPage h1 {
+                font-size: 20px;
+                margin-bottom: 30px;
+            }
+            
+            .whatsapp-button-inner {
+                width: 110px;
+                height: 110px;
+            }
+            
+            .whatsapp-button-inner i {
+                font-size: 45px;
+                margin-bottom: 8px;
+            }
+            
+            .whatsapp-button-inner div {
+                font-size: 13px;
+            }
+        }
+    </style>
+</div>
+
+    <script>
+        // Navigasi antar halaman
+        document.getElementById('visiMisiLink').addEventListener('click', function() {
+            document.getElementById('mainPage').style.display = 'none';
+            document.getElementById('visiMisiDetailPage').classList.add('active');
+        });
+        
+        document.getElementById('logoLink').addEventListener('click', function() {
+            document.getElementById('mainPage').style.display = 'none';
+            document.getElementById('logoDetailPage').classList.add('active');
+        });
+        
+        document.getElementById('strukturLink').addEventListener('click', function() {
+            document.getElementById('mainPage').style.display = 'none';
+            document.getElementById('strukturDetailPage').classList.add('active');
+        });
+        
+        document.getElementById('kontakLink').addEventListener('click', function() {
+            document.getElementById('mainPage').style.display = 'none';
+            document.getElementById('kontakDetailPage').classList.add('active');
+        });
+        
+        // Navigasi ke struktur lengkap IPNU
+        document.getElementById('ketuaIPNU').addEventListener('click', function() {
+            document.getElementById('strukturDetailPage').classList.remove('active');
+            document.getElementById('strukturIPNUPage').classList.add('active');
+        });
+        
+        // Navigasi ke struktur lengkap IPPNU
+        document.getElementById('ketuaIPPNU').addEventListener('click', function() {
+            document.getElementById('strukturDetailPage').classList.remove('active');
+            document.getElementById('strukturIPPNUPage').classList.add('active');
+        });
+        
+        // Tombol kembali untuk setiap halaman
+        document.getElementById('backButtonVisiMisi').addEventListener('click', function() {
+            document.getElementById('visiMisiDetailPage').classList.remove('active');
+            document.getElementById('mainPage').style.display = 'block';
+        });
+        
+        document.getElementById('backButtonLogo').addEventListener('click', function() {
+            document.getElementById('logoDetailPage').classList.remove('active');
+            document.getElementById('mainPage').style.display = 'block';
+        });
+        
+        document.getElementById('backButtonStruktur').addEventListener('click', function() {
+            document.getElementById('strukturDetailPage').classList.remove('active');
+            document.getElementById('mainPage').style.display = 'block';
+        });
+        
+        document.getElementById('backButtonKontak').addEventListener('click', function() {
+            document.getElementById('kontakDetailPage').classList.remove('active');
+            document.getElementById('mainPage').style.display = 'block';
+        });
+        
+        document.getElementById('backButtonStrukturIPNU').addEventListener('click', function() {
+            document.getElementById('strukturIPNUPage').classList.remove('active');
+            document.getElementById('strukturDetailPage').classList.add('active');
+        });
+        
+        document.getElementById('backButtonStrukturIPPNU').addEventListener('click', function() {
+            document.getElementById('strukturIPPNUPage').classList.remove('active');
+            document.getElementById('strukturDetailPage').classList.add('active');
+        });
+        
+        // Navigasi dengan keyboard (ESC untuk kembali)
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape') {
+                // Cek halaman mana yang aktif
+                const pages = document.querySelectorAll('.detail-page.active, .struktur-lengkap-page.active');
+                if (pages.length > 0) {
+                    const activePage = pages[0];
+                    
+                    if (activePage.id === 'strukturIPNUPage' || activePage.id === 'strukturIPPNUPage') {
+                        // Kembali ke struktur utama
+                        activePage.classList.remove('active');
+                        document.getElementById('strukturDetailPage').classList.add('active');
+                    } else {
+                        // Kembali ke halaman utama
+                        activePage.classList.remove('active');
+                        document.getElementById('mainPage').style.display = 'block';
+                    }
+                }
+            }
+        });
+    </script>
+</body>
+</html>
